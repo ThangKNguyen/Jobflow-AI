@@ -1,6 +1,6 @@
 # 🚀 JobFlow - AI-Powered Job & Event Discovery Agent
 
-**JobFlow** is an autonomous AI agent built on the Fetch.ai uAgents framework that helps users discover software engineering jobs, tech events, research people, and generate personalized introduction messages. It combines LangGraph workflows, LLM-powered intelligence, and multi-agent orchestration to deliver a seamless job search and networking experience.
+**JobFlow** is an autonomous AI agent built on the Fetch.ai uAgents framework that helps users discover software engineering jobs, tech events, research people, and generate personalized introduction messages. It combines LangGraph workflows, LLM-powered intelligence, and multi-agent orchestration to deliver a seamless job search and networking experience. Created by Thang Nguyen as an internship project at Fetch.ai, cohort Fall 2025
 
 ---
 
